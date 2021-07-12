@@ -26,4 +26,4 @@ Polar Name Extractor source code is completely written in Microsoft Visual Studi
 Yes, you can redistribute the modified sample application of a Polar component without source code for commercial purpose.
 
 ### Is there any documentation that comes with delivery/download of Polar Components?
-Wiki files with examples are included with each Polar Component. [Wiki] (https://github.com/polarsoftware/PolarNameExtractorCommunity/wiki)
+[Wiki](https://github.com/polarsoftware/PolarNameExtractorCommunity/wiki) help with examples are included with [here](https://github.com/polarsoftware/PolarNameExtractorCommunity/wiki)
