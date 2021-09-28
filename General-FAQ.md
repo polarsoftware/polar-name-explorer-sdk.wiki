@@ -19,11 +19,11 @@ Polar is a product oriented company and we do not customize our products. Howeve
 ### Can I use the source code instead of component when developing my own application? What do you mean by full source code access? Am I allowed to compile the full code in a local machine?
 Yes, you can compile and modify full source code according to your needs, provided the software is used in accordance to the Polar End User License Agreement. The Agreement is the part of the software.
 
-### In which program language is the source code of Polar Name Extractor written?
-Polar Name Extractor source code is completely written in Microsoft Visual Studio 2019 (C#).
+### In which program language is the source code of Polar Name Explorer written?
+Polar Name Explorer source code is completely written in Microsoft Visual Studio 2019 (C#).
 
 ### May I redistribute the modified sample application of a Polar component without source code for commercial purpose?
 Yes, you can redistribute the modified sample application of a Polar component without source code for commercial purpose.
 
 ### Is there any documentation that comes with delivery/download of Polar Components?
-[Wiki](https://github.com/polarsoftware/PolarNameExtractorCommunity/wiki) help with examples are included with [here](https://github.com/polarsoftware/PolarNameExtractorCommunity/wiki)
+[Wiki](https://github.com/polarsoftware/PolarNameExplorerCommunity/wiki) help with examples are included with [here](https://github.com/polarsoftware/PolarNameExplorerCommunity/wiki)
