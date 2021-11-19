@@ -1,4 +1,6 @@
 * [Home](/polarsoftware/PolarNameExplorerCommunity/wiki)
 * [Getting Started](/polarsoftware/PolarNameExplorerCommunity/wiki/Getting-started)
 * [FAQ](/polarsoftware/PolarNameExplorerCommunity/wiki/FAQ)
-* [General FAQ](/polarsoftware/PolarNameExplorerCommunity/wiki/General-FAQ)
+   * [General](/polarsoftware/PolarNameExplorerCommunity/wiki/General)
+   * [Purchasing](/polarsoftware/PolarNameExplorerCommunity/wiki/Purchasing)
+   * [Licencing](/polarsoftware/PolarNameExplorerCommunity/wiki/Licencing)
