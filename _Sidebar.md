@@ -3,4 +3,4 @@
 * [FAQ](/polarsoftware/PolarNameExplorerCommunity/wiki/FAQ)
    * [General](/polarsoftware/PolarNameExplorerCommunity/wiki/General)
    * [Purchasing](/polarsoftware/PolarNameExplorerCommunity/wiki/Purchasing)
-   * [Licencing](/polarsoftware/PolarNameExplorerCommunity/wiki/Licencing)
+   * [Licensing](/polarsoftware/PolarNameExplorerCommunity/wiki/Licensing)
