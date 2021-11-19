@@ -1,2 +1,8 @@
-### Is your license on a per-developer basis? Does each developer using your products require a license?  
-Yes. Each developer that uses our products must have their own license. We don't license per machine, per server, or demand any royalties or run-time fees. For more information, refer to our End-User License Agreement.
+FAQs: 
+...
+* [General](/polarsoftware/PolarNameExplorerCommunity/wiki/General)
+* [Purchasing](/polarsoftware/PolarNameExplorerCommunity/wiki/Purchasing)
+* [Licensing](/polarsoftware/PolarNameExplorerCommunity/wiki/Licensing)
+
+
+
