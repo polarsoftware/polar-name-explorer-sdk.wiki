@@ -1,5 +1,2 @@
 ### What types of payment do you accept?
-Our orders are primarily processed by PayPal.
-<!--
-### Do you offer bulk licensing pricing?
-For multiple licenses and discount options, please communicate with our Sales Team at sales@polarsoftware.com. -->
+We accept all major credit Cards, Debit Cards, PayPal and bank wire transfer through our eCommerce provider. We also accept Bitcoin.
