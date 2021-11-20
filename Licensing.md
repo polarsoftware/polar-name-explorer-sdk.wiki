@@ -9,7 +9,7 @@ Calling Polar Name Explorer API via one or more proxy or wrapper layers
 Building or compiling project which depends on Polar Name Explorer assemblies
 Writing unit tests for code which depends on Polar Name Explorer assemblies
 
-### I lost my serial number and key. How can I obtain my license information?
+### I lost my licence key. How can I obtain my license key?
 Please contact our Licensing Team via email at sales@polarsoftware.com to obtain your license information.
 
 ### Do you provide source code? 
@@ -28,6 +28,27 @@ No. Every developer who is using Polar Name Explorer library must have a license
 ### Do we have to pay for each copy of our software we ship that includes your component? 
 No. The component is licensed per-developer, not per user. Once you have purchased a license for each of your developers, you can redistribute the component DLLs with your application royalty free and to any number of end users and to any number of computers.
 
+
+## License keys for NuGet packages
+### When are license keys needed?
+You need it when you reference commercial Polar Name Explorer Component assemblies from NuGet.org. 
+
+### How do I get my trial license key?
+When you make a purchase we will send the licence key to your email.
+
+### Is the key validated online?
+No. There is no call-home license validation functionality. All license checks are performed offline.
+
+### How to use the license key? How to Upgrade from trial to full version of Polar Name Explorer component?
+You need to register the component in source code with full version licence key like this.
+```C#
+// Add this line to your application to set your key before working with Polar Name Explorer classes.
+Licenser.RegisterLicense("put-your-full-version-license-key-here");
+```
+ 
+<!--
+Do I have to change the key when I use a new version of Rebex component?
+As long as the new version was released no later than one year after your purchase, you won't need to change the key. -->
 
 
 
