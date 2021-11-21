@@ -43,9 +43,6 @@ The answer is no. This applies to both commercial and free libraries.
 ### Do we have to pay for each copy of our software we ship that includes your component? 
 No. The component is licensed per-developer, not per user. Once you have purchased a license for each of your developers, you can redistribute the component DLLs with your application royalty free and to any number of end users and to any number of computers.
 
-### Is your product royalty free?
-Yes.
-
 ### I lost my license key. How can I obtain my license key?
 Please contact our Licensing Team via email at sales@polarsoftware.com to obtain your license key.
 
