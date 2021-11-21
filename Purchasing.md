@@ -37,7 +37,7 @@ Link to installation packages download
 Please allow one or two business days for processing.
 
 ### Corporate purchase orders (PO)
-Send us your purchase order to sales@rebex.net. Please allow one or two business days for processing.
+Send us your purchase order to sales@polarsoftware.com. Please allow one or two business days for processing.
 
 ## Delivery - components
 To ensure the fastest possible delivery, download link is emailed to you immediately after your payment is finished.
