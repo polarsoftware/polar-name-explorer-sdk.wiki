@@ -16,6 +16,35 @@ Please contact our support team via email at support@polarsoftware.com for more 
 ### Is your product royalty free? 
 Yes.
 
+## Ordering and payment
+### Credit card or PayPal online
+Add item to the cart by click on the item price in our online shop.
+Fill out your contact info and submit the order.
+The download link will be delivered to you after just a few moments.
+You'll also receive a link to a printable invoice (sample invoice for online payment).
+This is the fastest and easiest way and works in every day including weekends and holidays.
+
+### Invoice + check or wire transfer/bank transfer
+Send us email and include:
+
+Your company billing info.
+Product which you want to license and license count.
+Your European VAT ID (if you have one).
+After you send us all the necessary data you will receive:
+
+Link to printable invoice (sample invoice for check/wire transfer payment).
+Link to installation packages download
+Please allow one or two business days for processing.
+
+### Corporate purchase orders (PO)
+Send us your purchase order to sales@rebex.net. Please allow one or two business days for processing.
+
+## Delivery - components
+To ensure the fastest possible delivery, download link is emailed to you immediately after your payment is finished.
+
+### Download purchased product
+Just after the ordering and payment is finished, you will receive an email with your download instructions. Using your email address and order number you can download the purchased product installation package.
+
 
 
 
