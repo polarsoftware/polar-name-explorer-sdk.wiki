@@ -13,6 +13,9 @@ Yes, absolutely. Our free email support is available to anyone evaluating or wor
 ### Can I extend the trial edition?
 Please contact our support team via email at support@polarsoftware.com for more information on extending the trial edition of the software.
 
+### How to upgrade from trial version to full version? 
+After purchasing the product, you will receive an email, with a full version license key, which you will register in your code as follows:
+
 ### Is your product royalty free? 
 Yes.
 
