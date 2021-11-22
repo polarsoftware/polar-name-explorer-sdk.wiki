@@ -1,6 +1,11 @@
 ### Purchasing facts:
-* 
-* 
+* We accept almost all types of payment (credit card, purchase order, wire transfer,…).
+
+* The applications you build can be distributed royalty-free.
+
+* Seamlessly transform trial to release version.
+
+* We offer free email support regardless of the version.
 
 
 ### What types of payment do you accept?
@@ -48,11 +53,10 @@ Please allow one or two business days for processing.
 Send us your purchase order to sales@polarsoftware.com. Please allow one or two business days for processing.
 
 ## Delivery - components
-To ensure the fastest possible delivery, download link is emailed to you immediately after your payment is finished.
+After purchasing the product, you will receive an email, with a full version license key, which you will register in your code as follows:
 
 ### Download purchased product
-Just after the ordering and payment is finished, you will receive an email with your download instructions. Using your email address and order number you can download the purchased product installation package.
-
+Just after the ordering and payment is finished, you will receive an email, with a full version license key, which you will register in your code.
 
 
 
