@@ -1,10 +1,7 @@
 ### Purchasing facts:
 * We accept almost all types of payment (credit card, purchase order, wire transfer,…).
-
 * The applications you build can be distributed royalty-free.
-
 * Seamlessly transform trial to release version.
-
 * We offer free email support regardless of the version.
 
 
