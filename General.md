@@ -29,4 +29,4 @@ Yes, you can redistribute the modified sample application of a Polar component w
 [Wiki](https://github.com/polarsoftware/PolarNameExplorerCommunity/wiki) help with examples are included with [here](https://github.com/polarsoftware/PolarNameExplorerCommunity/wiki)
 
 ### Do all names have gender?
-The vast majority of names in our name lists have a gender, but some do not. Gender is dependent on the country of origin and varies
+The vast majority of names in our name lists have a gender, but some do not. Gender is dependent on the country of origin and varies.
