@@ -57,6 +57,12 @@ An affix that appears at the beginning of a name. For example, in the family nam
 A term or phrase that is added to the end of a personal name to distinguish that name by specifying a generational standing (such as Junior or Senior, or "fils" in French for Junior), an achievement academic or religious rank that the person has attained (for example, Ph.D.), or a professional qualification of some kind (for example, D.D.S.). For name-matching purposes, a qualifier is considered a peripheral or minor part of a personal name. See also honorific.
 
 ## S
+### score
+The result of a computational analysis. See also [scoring](#scoring).
+
+### scoring
+The process of computing how closely the attributes for an incoming identity match the attributes of an existing entity.
+
 ### surname
 A name that is added to a given name and identifies an individual as part of a group of people, such as a family, tribe, or caste. A surname is a key element of a personal name, along with a given name. Surnames are not used in some parts of the world. See also [given name](#given-name), [personal name](#personal-name).
 
