@@ -16,3 +16,8 @@ A name that refers to an individual human being and that consists of one or more
 ## S
 ### surname
 A name that is added to a given name and identifies an individual as part of a group of people, such as a family, tribe, or caste. A surname is a key element of a personal name, along with a given name. Surnames are not used in some parts of the world. See also [given name](#given-name), [personal name](#personal-name).
+
+## T
+### title
+The part of a personal name that represents a social, religious, or academic status, such as "Dr.," "Ms.," or "Colonel." A title is an optional part of a personal name that typically precedes given names. For name-matching purposes, a title is considered to be a peripheral or minor part of a personal name.
+See also [honorific](#honorific).
