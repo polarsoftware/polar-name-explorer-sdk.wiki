@@ -13,9 +13,17 @@ A name that is used to identify an individual within a group, such as a family. 
 ### honorific
 Prefix or suffix that indicates social status that is either attained by a person or conferred upon a person. See also [qualifier](#qualifier), [title](#title).
 
+## N
+### name field
+A data construct that consists of one or more name phrases or name tokens. See also [name phrase](#name-phrase), [name token](#name-token).
+
 ## P
 ### personal name
 A name that refers to an individual human being and that consists of one or more given names, surnames, titles, or qualifiers. A full personal name refers to an individual and might encode information that indicates social class, religious and political backgrounds, educational levels, ethnic or cultural backgrounds, and regional provenance. A personal name is made up of one or two name fields. See also [given name](#given-name), [surname](#surname), [title](#title), [qualifier](#qualifier), [name field](#name-field).
+
+## Q
+### qualifier
+A term or phrase that is added to the end of a personal name to distinguish that name by specifying a generational standing (such as Junior or Senior, or "fils" in French for Junior), an achievement academic or religious rank that the person has attained (for example, Ph.D.), or a professional qualification of some kind (for example, D.D.S.). For name-matching purposes, a qualifier is considered a peripheral or minor part of a personal name. See also honorific.
 
 ## S
 ### surname
