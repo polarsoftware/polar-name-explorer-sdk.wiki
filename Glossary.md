@@ -12,3 +12,7 @@ A name that is used to identify an individual within a group, such as a family. 
 ## P
 ### personal name
 A name that refers to an individual human being and that consists of one or more given names, surnames, titles, or qualifiers. A full personal name refers to an individual and might encode information that indicates social class, religious and political backgrounds, educational levels, ethnic or cultural backgrounds, and regional provenance. A personal name is made up of one or two name fields. See also [given name](#given-name), surname, title, qualifier, name field.
+
+## S
+### surname
+A name that is added to a given name and identifies an individual as part of a group of people, such as a family, tribe, or caste. A surname is a key element of a personal name, along with a given name. Surnames are not used in some parts of the world. See also [given name](#given-name), [personal name](#personal-name).
