@@ -7,7 +7,7 @@ A name part that is used to identify an individual within a group, such as a fam
 
 ## G
 ### given name
-A name that is used to identify an individual within a group, such as a family. A person can have multiple given names. A given name is the key element of a personal name. A given name might be the only name element that is universal across all names around the world. See also [surname](#surname), [personal name](#personal name).
+A name that is used to identify an individual within a group, such as a family. A person can have multiple given names. A given name is the key element of a personal name. A given name might be the only name element that is universal across all names around the world. See also [surname](#surname), [personal name](#personal-name).
 
 ## P
 ### personal name
