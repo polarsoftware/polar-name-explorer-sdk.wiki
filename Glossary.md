@@ -39,8 +39,18 @@ An inseparable unit that consists of a name stem and any affixes that are associ
 The smallest indivisible element of a name, which is delineated by white space or punctuation. Name tokens combine to form name phrases and name fields. One name token might contain multiple name parts. Name tokens are either affixes or stems. The exact function of a name token depends upon its placement in the personal name. See also [name field](#name-field), [name phrase](#name-phrase), [name stem](#name-stem).
 
 ## P
+
+### parsing
+A process that analyzes text to determine its structure and divides the text into individual tokens.
+
+### parsed name
+A name whose syntactic structure (that is, name phrases, name fields, titles, and qualifiers) has been defined and represented as output from the parsing process.
+
 ### personal name
 A name that refers to an individual human being and that consists of one or more given names, surnames, titles, or qualifiers. A full personal name refers to an individual and might encode information that indicates social class, religious and political backgrounds, educational levels, ethnic or cultural backgrounds, and regional provenance. A personal name is made up of one or two name fields. See also [given name](#given-name), [surname](#surname), [title](#title), [qualifier](#qualifier), [name field](#name-field).
+
+### prefix
+An affix that appears at the beginning of a name. For example, in the family name "de Rosa," the affix "de" is a prefix. 
 
 ## Q
 ### qualifier
