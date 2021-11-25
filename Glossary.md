@@ -7,18 +7,18 @@ A possible variation of a name, which is used to improve name analysis and scori
 
 ## F
 ### family name
-See [last](#last-name).
+See [last name](#last-name).
 
 ### first name
-A name part that is used to identify an individual within a group, such as a family. A person can have multiple first name . A first name is the key element of a personal name. A first name might be the only name element that is universal across all names around the world. See also: [given name](#given-name), [last name](#last-name), [personal name](#personal-name).
+A name part that is used to identify an individual within a group, such as a family. A person can have multiple first name . A first name is the key element of a personal name. A first name might be the only name element that is universal across all names around the world. See also: [last name](#last-name), [personal name](#personal-name).
 
 ## L
 ### last name
-A name that is added to a given name and identifies an individual as part of a group of people, such as a family, tribe, or caste. A surname is a key element of a personal name, along with a given name. Surnames are not used in some parts of the world. See also [personal name](#personal-name).
+A name that is added to a first name and identifies an individual as part of a group of people, such as a family, tribe, or caste. A last name is a key element of a personal name, along with a firts name. Last names are not used in some parts of the world. See also [personal name](#personal-name).
 
 ## M
 ### middle name
-The second given name in Anglo names. See [given name](#given-name) and [first name](#first-name).
+The second given name in Anglo names. See [first name](#first-name).
 
 ## N
 ### name field
@@ -39,7 +39,7 @@ A process that analyzes text to determine its structure and divides the text int
 A name whose syntactic structure (that is, name phrases, name fields, titles, and qualifiers) has been defined and represented as output from the parsing process.
 
 ### personal name
-A name that refers to an individual human being and that consists of one or more given names, surnames, titles, or qualifiers. A full personal name refers to an individual and might encode information that indicates social class, religious and political backgrounds, educational levels, ethnic or cultural backgrounds, and regional provenance. A personal name is made up of one or two name fields. See also [given name](#given-name), [surname](#surname), [title](#title), [qualifier](#qualifier), [name field](#name-field).
+A name that refers to an individual human being and that consists of one or more given names, surnames, titles, or qualifiers. A full personal name refers to an individual and might encode information that indicates social class, religious and political backgrounds, educational levels, ethnic or cultural backgrounds, and regional provenance. A personal name is made up of one or two name fields. See also [surname](#surname), [title](#title), [qualifier](#qualifier), [name field](#name-field).
 
 ### prefix
 An affix that appears at the beginning of a name. For example, in the family name "de Gonzales," the affix "de" is a prefix. 
