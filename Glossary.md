@@ -20,6 +20,14 @@ A name that is used to identify an individual within a group, such as a family. 
 ### honorific
 Prefix or suffix that indicates social status that is either attained by a person or conferred upon a person. See also [qualifier](#qualifier), [title](#title).
 
+## J
+### JavaScript Object Notation (JSON)
+A lightweight data-interchange format that is based on the object-literal notation of JavaScript. JSON is programming-language neutral but uses conventions from languages that include C, C++, C#, Java, JavaScript, Perl, Python.
+
+## M
+### middle name
+The second given name in Anglo names. See [given name](#given-name) and [first name](#first-name).
+
 ## N
 ### name field
 A data construct that consists of one or more name phrases or name tokens. See also [name phrase](#name-phrase), [name token](#name-token).
