@@ -6,7 +6,7 @@ This glossary includes terms and definitions for Polar Name Explorer.
 A possible variation of a name, which is used to improve name analysis and scoring. See also [name variant](#name-variant).
 
 ## F
-## family name
+### family name
 See [surname](#surname).
 
 ### first name
