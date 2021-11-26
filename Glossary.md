@@ -2,6 +2,10 @@ This glossary includes terms and definitions for Polar Name Explorer.
 
 
 ## A
+
+### affix
+A letter or group of letters added to the beginning or end of a word to change its meaning. The prefix un- in unhappy and the suffix -less in careless are both affixes.
+
 ### alternate parse name
 A possible variation of a name, which is used to improve name analysis and scoring. 
 
