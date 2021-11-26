@@ -24,11 +24,15 @@ The second given name in Anglo names. See [first name](#first-name).
 ### name field
 A data construct that consists of one or more name phrases. See also [name phrase](#name-phrase), [name token](#name-token).
 
+### name list
+
 ### name phrase
 An inseparable unit that consists of a name stem and any affixes that are associated with that name stem. Some name phrases might be made up of multiple stems, as in an English name like Mary-Anne. One or more name phrases can be combined to create a name field. See also [name field](#name-field), [name token](#name-token).
 
 ### name token
 The smallest indivisible element of a name, which is delineated by white space or punctuation. Name tokens combine to form name phrases and name fields. One name token might contain multiple name parts. Name tokens are either affixes or stems. The exact function of a name token depends upon its placement in the personal name. See also [name field](#name-field), [name phrase](#name-phrase), [name stem](#name-stem).
+
+### name stem
 
 ## P
 
